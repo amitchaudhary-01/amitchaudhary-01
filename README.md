@@ -10,7 +10,7 @@ I am a passionate **Full-Stack Web Developer** specializing in building modern, 
 * **Styling & UI:** Tailwind CSS, Bootstrap, Material-UI, AOS (Animate On Scroll), Framer motion
 * **Backend:** Node.js, Express.js
 * **Databases:** MongoDB, Mongoose, Postgresql (familiar) .
-* **Tools & Version Control:** Git, GitHub, Postman, VS Code, Vercel, 
+* **Tools & Version Control:** Git, GitHub, Postman, VS Code, Vercel, Render
 
 ---
 
